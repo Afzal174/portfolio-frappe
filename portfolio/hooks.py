@@ -5,6 +5,16 @@ app_description = "Portfolio"
 app_email = "mohamedafzal525@gmail.com"
 app_license = "mit"
 
+add_to_apps_screen = [
+    {
+        "name": "portfolio",
+        "logo": "/assets/frappe/images/frappe-framework-logo.svg",
+        "title": "Profile",
+        "route": "/portfolio",
+    }
+]
+
+
 # Apps
 # ------------------
 

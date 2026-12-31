@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mohamed Afzal — Full-Stack &amp; AI/ML Developer</title>
+    <meta
+      name="description"
+      content="Architectural developer portfolio and interactive engineering case studies by Mohamed Afzal — full-stack web applications, REST APIs, and applied AI/ML systems."
+    />
+    <meta property="og:title" content="Mohamed Afzal — Full-Stack &amp; AI/ML Developer" />
+    <meta
+      property="og:description"
+      content="Architectural developer portfolio and interactive engineering case studies by Mohamed Afzal — full-stack web applications, REST APIs, and applied AI/ML systems."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0c0d10" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/portfolio/css/portfolio.css" />
+  </head>
+  <body>
+    <div class="grain-overlay" aria-hidden="true"></div>
+    <div class="scroll-rail" aria-hidden="true">
+      <div class="scroll-rail__bar" id="scroll-progress"></div>
+    </div>
+
+    <!-- Top Coordinate Bar -->
+    <header class="topbar" id="topbar">
+      <div class="container topbar__inner">
+        <a href="#top" class="brand-mark" aria-label="Mohamed Afzal home">
+          <span class="brand-mark__square" aria-hidden="true"></span>
+          <span>Mohamed Afzal</span>
+        </a>
+
+        <div class="topbar__meta">
+          <span class="status-pill" title="Open for Full-Time &amp; Freelance opportunities">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open to work</span>
+          </span>
+          <span class="topbar__clock tabular" id="ist-clock">MAA · IST</span>
+          <button
+            type="button"
+            class="cmd-trigger"
+            id="cmd-open-btn"
+            aria-label="Open command palette"
+            aria-haspopup="dialog"
+          >
+            <span>Jump</span>
+            <kbd>⌘K</kbd>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- 1. Obsidian Monolith Hero -->
+      <section class="hero" data-theme="dark" aria-label="Introduction">
+        <div class="hero__backdrop" aria-hidden="true">
+          <div class="hero__gridlines"></div>
+          <img
+            src="/assets/portfolio/images/hero-sculpture.jpg"
+            alt=""
+            class="hero__sculpture"
+            id="hero-sculpture"
+          />
+          <div class="hero__vignette"></div>
+        </div>
+
+        <div class="container hero__content">
+          <div>
+            <div class="hero__eyebrow mono-label">
+              <span class="hero__eyebrow-rule" aria-hidden="true"></span>
+              <span>Full-Stack &amp; AI/ML Developer</span>
+              <span aria-hidden="true">·</span>
+              <span>Chennai, India</span>
+            </div>
+
+            <h1 class="hero__title">
+              Engineering systems with
+              <span class="serif-italic">clarity</span> &amp; intent<span class="hero__title-dot">.</span>
+            </h1>
+
+            <p class="hero__sub">
+              Computer Science graduate with full-stack internship experience at Infosys
+              Springboard — shaping calm React.js interfaces, explicit REST workflows, and applied
+              Python AI systems built for real users.
+            </p>
+
+            <div class="hero__actions">
+              <a href="#work" class="btn btn--signal">
+                <span>Explore Case Studies</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m13 6 6 6-6 6" />
+                </svg>
+              </a>
+              <a href="#inquire" class="btn btn--ghost-dark">
+                <span>Start an Inquiry</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Featured Project Plate -->
+          <aside class="hero-plate" aria-label="Featured case study preview">
+            <div class="hero-plate__head">
+              <div class="hero-plate__tabs" role="tablist" aria-label="Select featured project" id="hero-tabs"></div>
+              <button type="button" class="hero-plate__open" id="hero-open-spec">
+                <span>Open Spec</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+                  <path d="M7 17 17 7" />
+                  <path d="M8 7h9v9" />
+                </svg>
+              </button>
+            </div>
+            <div class="hero-plate__body" id="hero-plate-body"></div>
+          </aside>
+        </div>
+
+        <!-- Bottom Proof Ribbon -->
+        <div class="container hero__ribbon">
+          <div class="proof-grid">
+            <div class="proof-item">
+              <span class="proof-item__val tabular">04</span>
+              <span class="proof-item__label">Documented Case Studies</span>
+              <span class="proof-item__sub">Full-stack · NLP · ML · Systems</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-item__val">Infosys</span>
+              <span class="proof-item__label">Springboard Internship</span>
+              <span class="proof-item__sub">Full Stack Developer Intern</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-item__val">B.E. CSE</span>
+              <span class="proof-item__label">Sathyabama Institute</span>
+              <span class="proof-item__sub">Chennai, India</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-item__val tabular">24 hrs</span>
+              <span class="proof-item__label">Inquiry Response</span>
+              <span class="proof-item__sub">Roles &amp; freelance builds</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Signal Discipline Ticker -->
+      <div class="ticker no-print" aria-hidden="true">
+        <div class="ticker__track">
+          <span class="ticker__item">React.js Interfaces <i class="ticker__sep"></i></span>
+          <span class="ticker__item">REST API Architecture <i class="ticker__sep"></i></span>
+          <span class="ticker__item">Python &amp; NLP Pipelines <i class="ticker__sep"></i></span>
+          <span class="ticker__item">Groq LLaMA Integration <i class="ticker__sep"></i></span>
+          <span class="ticker__item">Scikit-learn &amp; Streamlit <i class="ticker__sep"></i></span>
+          <span class="ticker__item">Type-Safe Systems <i class="ticker__sep"></i></span>
+          <span class="ticker__item">React.js Interfaces <i class="ticker__sep"></i></span>
+          <span class="ticker__item">REST API Architecture <i class="ticker__sep"></i></span>
+          <span class="ticker__item">Python &amp; NLP Pipelines <i class="ticker__sep"></i></span>
+          <span class="ticker__item">Groq LLaMA Integration <i class="ticker__sep"></i></span>
+          <span class="ticker__item">Scikit-learn &amp; Streamlit <i class="ticker__sep"></i></span>
+          <span class="ticker__item">Type-Safe Systems <i class="ticker__sep"></i></span>
+        </div>
+      </div>
+
+      <!-- 2. Selected Work — Warm Archival Bone -->
+      <section class="section section--bone" id="work" data-theme="light" aria-labelledby="work-heading">
+        <div class="container">
+          <header class="section-head reveal">
+            <div>
+              <div class="section-kicker mono-label">
+                <span class="section-kicker__num">01</span>
+                <span>Selected Archive</span>
+              </div>
+              <h2 class="section-title" id="work-heading">
+                Engineering <span class="serif-italic">Monographs</span>
+              </h2>
+              <p class="section-lead">
+                Deep-dive case studies featuring interactive system steppers, REST API contracts,
+                and copyable Python pipelines. Click any plate to open the full monograph sheet.
+              </p>
+            </div>
+            <div class="mono-label tabular" style="color: var(--ink-muted);" id="work-count">
+              04 / 04 Entries
+            </div>
+          </header>
+
+          <div class="controls-bar no-print">
+            <div class="filter-strip" role="tablist" aria-label="Filter projects by discipline" id="filter-strip"></div>
+
+            <div class="view-switcher" role="group" aria-label="Switch layout view" id="view-switcher">
+              <button type="button" class="view-btn is-active" data-view="gallery" aria-pressed="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7" />
+                  <rect x="14" y="3" width="7" height="7" />
+                  <rect x="3" y="14" width="7" height="7" />
+                  <rect x="14" y="14" width="7" height="7" />
+                </svg>
+                <span>Gallery</span>
+              </button>
+              <button type="button" class="view-btn" data-view="index" aria-pressed="false">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="8" y1="6" x2="21" y2="6" />
+                  <line x1="8" y1="12" x2="21" y2="12" />
+                  <line x1="8" y1="18" x2="21" y2="18" />
+                  <circle cx="4" cy="6" r="1" />
+                  <circle cx="4" cy="12" r="1" />
+                  <circle cx="4" cy="18" r="1" />
+                </svg>
+                <span>Index</span>
+              </button>
+              <button type="button" class="view-btn" data-view="deck" aria-pressed="false">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="4" width="8" height="16" />
+                  <rect x="13" y="4" width="8" height="16" />
+                </svg>
+                <span>Deck</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="work-stage"></div>
+        </div>
+      </section>
+
+      <!-- 3. Dark-Room System Bench (Build Lab) -->
+      <section class="section section--obsidian" id="lab" data-theme="dark" aria-labelledby="lab-heading">
+        <div class="container">
+          <header class="section-head reveal">
+            <div>
+              <div class="section-kicker mono-label">
+                <span class="section-kicker__num">02</span>
+                <span>System Bench</span>
+              </div>
+              <h2 class="section-title" id="lab-heading">
+                From schema to <span class="serif-italic">shipped</span> code.
+              </h2>
+              <p class="section-lead">
+                Inspect how each build moves through explicit data modeling, resilient UI
+                composition, and reproducible release verification.
+              </p>
+            </div>
+          </header>
+
+          <div class="bench-grid">
+            <div>
+              <div class="bench-stages" id="bench-stages"></div>
+              <div class="bench-pipeline" id="bench-pipeline" aria-hidden="true"></div>
+            </div>
+
+            <div>
+              <div class="code-terminal">
+                <div class="code-terminal__bar">
+                  <div class="code-terminal__left">
+                    <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span class="code-terminal__file" id="bench-filename"></span>
+                  </div>
+                  <button type="button" class="copy-btn" id="bench-copy-btn">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="1" />
+                      <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+                    </svg>
+                    <span id="bench-copy-label">Copy</span>
+                  </button>
+                </div>
+                <pre class="code-terminal__pre" id="bench-code"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Experience Ledger & Technical Capability Matrix -->
+      <section class="section section--bone" id="profile" data-theme="light" aria-labelledby="profile-heading">
+        <div class="container">
+          <div class="exp-layout">
+            <aside class="exp-aside reveal">
+              <div class="section-kicker mono-label">
+                <span class="section-kicker__num">03</span>
+                <span>Background</span>
+              </div>
+              <h2 class="section-title" id="profile-heading">
+                Experience &amp; <span class="serif-italic">Education</span>
+              </h2>
+              <p class="section-lead">
+                Computer Science graduate based in Chennai focused on modular web applications,
+                dependable backend workflows, and practical Python machine learning integration.
+              </p>
+
+              <div class="no-print" style="margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.75rem;">
+                <button type="button" class="btn btn--obsidian" id="print-resume-btn">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polyline points="6 9 6 2 18 2 18 9" />
+                    <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                    <rect x="6" y="14" width="12" height="8" />
+                  </svg>
+                  <span>Print Summary / PDF</span>
+                </button>
+                <a
+                  href="https://github.com/Afzal174"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--outline-bone"
+                >
+                  <span>GitHub</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17 17 7" />
+                    <path d="M8 7h9v9" />
+                  </svg>
+                </a>
+              </div>
+            </aside>
+
+            <div class="exp-list" id="experience-list"></div>
+          </div>
+
+          <div class="skills-section reveal">
+            <div class="skills-head">
+              <div>
+                <div class="section-kicker mono-label">
+                  <span class="section-kicker__num">04</span>
+                  <span>Capabilities</span>
+                </div>
+                <h3 class="section-title" style="font-size: clamp(1.75rem, 3vw, 2.4rem);">
+                  Technical Matrix
+                </h3>
+                <p class="section-lead" style="margin-top: 0.45rem;">
+                  Select a role lens to spotlight the most relevant stack areas.
+                </p>
+              </div>
+              <div class="filter-strip no-print" role="tablist" aria-label="Filter skills by role lens" id="role-lens-strip"></div>
+            </div>
+
+            <div class="skills-grid" id="skills-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Two-Tone Inquiry Studio -->
+      <section class="inquiry-section" id="inquire" data-theme="light" aria-labelledby="inquiry-heading">
+        <div class="container">
+          <div class="inquiry-card reveal">
+            <div class="inquiry-panel">
+              <div>
+                <div class="section-kicker mono-label">
+                  <span class="section-kicker__num">05</span>
+                  <span>Contact &amp; Hiring</span>
+                </div>
+                <h2 class="inquiry-panel__title" id="inquiry-heading">
+                  Start a conversation about your next <span class="serif-italic">role</span> or build.
+                </h2>
+                <p class="inquiry-panel__lead">
+                  Hiring a full-stack engineer, planning a web application, or exploring an applied
+                  AI prototype? Share a brief note — typical replies arrive within 24 hours.
+                </p>
+              </div>
+
+              <div class="inquiry-info">
+                <div>
+                  <span class="info-row__label">Direct Email</span>
+                  <div class="info-email-wrap">
+                    <a href="mailto:mohamedafzal1744@gmail.com" class="info-email" id="profile-email-link">
+                      mohamedafzal1744@gmail.com
+                    </a>
+                    <button type="button" class="copy-btn" id="copy-email-btn">Copy</button>
+                  </div>
+                </div>
+
+                <div class="info-split">
+                  <div>
+                    <span class="info-row__label">Location</span>
+                    <div>Chennai, India</div>
+                    <div class="mono-label tabular" style="color: var(--paper-muted); margin-top: 0.25rem; font-size: 0.68rem;">
+                      IST (UTC+5:30)
+                    </div>
+                  </div>
+                  <div>
+                    <span class="info-row__label">Profiles</span>
+                    <div class="info-links">
+                      <a href="https://github.com/Afzal174" target="_blank" rel="noopener noreferrer">
+                        <span>GitHub</span>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                          <path d="M7 17 17 7" /><path d="M8 7h9v9" />
+                        </svg>
+                      </a>
+                      <a href="https://linkedin.com/in/mohamed-afzal-7ba942314" target="_blank" rel="noopener noreferrer">
+                        <span>LinkedIn</span>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                          <path d="M7 17 17 7" /><path d="M8 7h9v9" />
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <div id="saved-receipts-wrap" hidden>
+                  <button type="button" class="receipts-toggle" id="receipts-toggle-btn"></button>
+                  <div class="receipts-list" id="receipts-list" hidden></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="inquiry-form-wrap" id="inquiry-form-mount"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal Obsidian Footer -->
+    <footer class="footer" data-theme="dark">
+      <div class="container footer__inner">
+        <div>
+          <strong style="color: #fff;">Mohamed Afzal</strong>
+          <span style="margin-inline: 0.5rem; color: var(--paper-muted);">·</span>
+          <span class="mono-label" style="color: var(--paper-muted); font-size: 0.7rem;">
+            afzalweb.online · © <span id="footer-year">2026</span>
+          </span>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer links">
+          <a href="#work">Archive</a>
+          <a href="#lab">System Bench</a>
+          <a href="#profile">Profile</a>
+          <a href="https://github.com/Afzal174" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://linkedin.com/in/mohamed-afzal-7ba942314" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </nav>
+      </div>
+    </footer>
+
+    <!-- Floating Bottom Command Dock -->
+    <nav class="floating-dock no-print" aria-label="Quick section navigation" id="floating-dock">
+      <a href="#work" class="dock-link is-active" data-section="work">Archive</a>
+      <a href="#lab" class="dock-link" data-section="lab">Lab</a>
+      <a href="#profile" class="dock-link" data-section="profile">Profile</a>
+      <a href="#inquire" class="dock-cta" data-section="inquire">Inquire</a>
+    </nav>
+
+    <!-- Case Study Monograph Slide-Over Drawer -->
+    <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+    <aside
+      class="drawer"
+      id="case-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="drawer-title"
+      aria-hidden="true"
+    >
+      <div class="drawer__header">
+        <div class="drawer__crumbs" id="drawer-crumbs"></div>
+        <button type="button" class="drawer__close" id="drawer-close-btn" aria-label="Close case study">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="drawer__scroll" id="drawer-content"></div>
+      <div class="drawer__footer" id="drawer-footer"></div>
+    </aside>
+
+    <!-- Quick Jump Command Palette (⌘K) -->
+    <div class="cmd-backdrop" id="cmd-backdrop" role="dialog" aria-modal="true" aria-label="Quick navigation command palette">
+      <div class="cmd-dialog">
+        <div class="cmd-input-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--signal);" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" />
+          </svg>
+          <input
+            type="text"
+            class="cmd-input"
+            id="cmd-input"
+            placeholder="Jump to project, section, or action…"
+            autocomplete="off"
+          />
+          <span class="mono-label" style="color: var(--paper-muted); font-size: 0.65rem;">ESC</span>
+        </div>
+        <div class="cmd-results" id="cmd-results"></div>
+        <div class="cmd-foot">
+          <span>↑↓ Navigate · Enter Open</span>
+          <span>Signal &amp; Stone Index</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Live Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="/assets/portfolio/js/portfolio.js" defer></script>
+  </body>
+</html>
