@@ -1,0 +1,19 @@
+[build]
+  command = "bash scripts/build-static.sh"
+  publish = "dist"
+
+[[redirects]]
+  from = "/portfolio"
+  to = "/"
+  status = 301
+
+[[headers]]
+  for = "/assets/portfolio/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/assets/portfolio/resume/*.pdf"
+  [headers.values]
+    Content-Type = "application/pdf"
+    X-Content-Type-Options = "nosniff"

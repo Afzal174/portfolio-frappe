@@ -12,6 +12,8 @@
     name: 'Mohamed Afzal',
     domain: 'afzalweb.online',
     email: 'mohamedafzal1744@gmail.com',
+    formEndpoint: 'https://formsubmit.co/ajax/mohamedafzal1744@gmail.com',
+    resumeUrl: '/assets/portfolio/resume/Mohamed_Afzal_Resume.pdf',
     githubUrl: 'https://github.com/Afzal174',
     linkedinUrl: 'https://linkedin.com/in/mohamed-afzal-7ba942314',
     location: 'Chennai, India',
@@ -33,7 +35,8 @@
       imageAlt:
         'Evening architectural boulevard with brushed steel civic waste station and ambient LED lighting.',
       stack: ['React.js', 'Node.js', 'REST APIs', 'JavaScript', 'SQL', 'Responsive CSS'],
-      githubUrl: 'https://github.com/Afzal174',
+      liveUrl: 'https://clean-street1.vercel.app/',
+      githubUrl: 'https://github.com/Afzal174/Clean-Street1',
       metrics: [
         { value: '4 Stages', label: 'Explicit report lifecycle' },
         { value: 'REST API', label: 'Predictable data contracts' },
@@ -116,7 +119,8 @@
       image: '/assets/portfolio/images/case-nlp.jpg',
       imageAlt: 'Smoked optical glass cylinder beside a matte black sphere on carved slate.',
       stack: ['Python', 'NLP', 'LLaMA (Groq API)', 'Sentiment Analysis', 'Flask', 'Email/SMS Alerts'],
-      githubUrl: 'https://github.com/Afzal174',
+      liveUrl: 'https://senti-bot-ai-powered-sentiment-analysis.onrender.com',
+      githubUrl: 'https://github.com/Afzal174/Senti-Bot-AI-Powered-Sentiment-Analysis-Chatbot',
       metrics: [
         { value: 'Groq LLaMA', label: 'Fast conversational inference' },
         { value: 'NLP Gate', label: 'Sentiment + emotion pre-check' },
@@ -199,7 +203,8 @@
       imageAlt:
         'Borosilicate glass laboratory slides and brushed steel calibration blocks arranged symmetrically on dark slate.',
       stack: ['Python', 'Random Forest', 'Scikit-learn', 'Streamlit', 'Data Analysis', 'Google Colab'],
-      githubUrl: 'https://github.com/Afzal174',
+      liveUrl: 'https://disease-prediction-afzal3anjnqo6if5e5fjonyz4vw.streamlit.app/',
+      githubUrl: 'https://github.com/Afzal174/Disease-Prediction',
       metrics: [
         { value: '2 Models', label: 'Diabetes & heart disease flows' },
         { value: 'Random Forest', label: 'Interpretable tabular ensemble' },
@@ -269,8 +274,93 @@
       inquiryTopic: 'Technical Consulting',
     },
     {
-      id: 'signal-stone-system',
+      id: 'hotel-reservation-system',
       index: '04',
+      title: 'Hotel Reservation System',
+      shortTitle: 'Hotel Reservation System',
+      category: 'Full-Stack',
+      year: '2025',
+      context: 'Frontend & Booking UI',
+      role: 'Frontend Developer',
+      summary:
+        'A responsive hotel booking web application built with clean HTML, CSS, and interactive JavaScript components — engineered for smooth room discovery and seamless cross-device navigation.',
+      image: '/assets/portfolio/images/case-hotel.jpg',
+      imageAlt:
+        'Minimalist architectural dark concrete boutique hotel lobby with travertine reception desk and subtle vermilion accent strip.',
+      stack: ['HTML5', 'CSS3', 'JavaScript', 'Responsive UI', 'Netlify'],
+      liveUrl: 'https://acjhotel.netlify.app/',
+      githubUrl: 'https://github.com/Afzal174/Hotel-Reservation-Management-System',
+      metrics: [
+        { value: 'Responsive', label: 'Mobile-to-desktop layouts' },
+        { value: 'Interactive', label: 'Smooth booking UI components' },
+        { value: 'Deployed', label: 'Live on Netlify' },
+      ],
+      problem:
+        'Travelers browsing hotel stays on mobile and desktop often abandon cluttered booking interfaces with slow layout shifts, hidden room details, or confusing reservation forms.',
+      approach:
+        'Designed a calm, structured booking experience using semantic HTML5, responsive CSS layouts, and interactive JavaScript components so guests can explore rooms and submit inquiries effortlessly across screen sizes.',
+      architecture: [
+        {
+          step: '01',
+          label: 'Landing & Discovery',
+          detail: 'Clear hospitality hero showcasing rooms, amenities, and immediate booking navigation.',
+          artifact: 'index.html · layout',
+        },
+        {
+          step: '02',
+          label: 'Room Catalogue',
+          detail: 'Responsive grid cards presenting room types, pricing highlights, and visual previews.',
+          artifact: 'CSS Grid / Flexbox',
+        },
+        {
+          step: '03',
+          label: 'Interactive Controls',
+          detail: 'Vanilla JavaScript powers smooth navigation menus, room selection, and UI feedback.',
+          artifact: 'script.js · DOM state',
+        },
+        {
+          step: '04',
+          label: 'Static Deployment',
+          detail: 'Shipped as a lightweight, fast-loading static site hosted on Netlify.',
+          artifact: 'acjhotel.netlify.app',
+        },
+      ],
+      specTitle: 'Frontend Layer Breakdown',
+      specKind: 'table',
+      specRows: [
+        {
+          label: 'Markup',
+          target: 'Semantic HTML5',
+          detail: 'Accessible page structure for hero, room showcase, amenities, and booking sections.',
+        },
+        {
+          label: 'Style',
+          target: 'Responsive CSS3',
+          detail: 'Fluid breakpoints and clean spacing tuned for mobile, tablet, and widescreen displays.',
+        },
+        {
+          label: 'Logic',
+          target: 'Interactive JavaScript',
+          detail: 'Client-side interactions for booking controls, navigation toggles, and user feedback.',
+        },
+        {
+          label: 'Host',
+          target: 'Netlify Edge CDN',
+          detail: 'Zero-cold-start live deployment reachable at acjhotel.netlify.app.',
+        },
+      ],
+      decisions: [
+        'Prioritized clean visual hierarchy and whitespace so room options scan effortlessly.',
+        'Kept zero heavy framework dependencies for instant load performance on mobile connections.',
+        'Tested responsive breakpoints to ensure forms and navigation remain thumb-friendly.',
+      ],
+      outcome:
+        'Delivered a polished, live-deployed hotel booking frontend demonstrating practical responsive layout design and crisp user interaction flows.',
+      inquiryTopic: 'Project Build',
+    },
+    {
+      id: 'signal-stone-system',
+      index: '05',
       title: 'Signal & Stone Portfolio Architecture',
       shortTitle: 'Portfolio Design System',
       category: 'Full-Stack',
@@ -282,8 +372,9 @@
       image: '/assets/portfolio/images/case-system.jpg',
       imageAlt:
         'Overhead view of a modular concrete, brushed steel, and signal-red architectural grid.',
-      stack: ['Frappe Framework', 'HTML5', 'CSS Design Tokens', 'Vanilla ES6', 'Print CSS', 'WCAG AA'],
-      githubUrl: 'https://github.com/Afzal174',
+      stack: ['Frappe Framework', 'HTML5', 'CSS Design Tokens', 'Vanilla ES6', 'WCAG AA'],
+      liveUrl: 'https://thriving-entremet-d1d703.netlify.app/',
+      githubUrl: 'https://github.com/Afzal174/portfolio-frappe',
       metrics: [
         { value: 'Zero Build', label: 'Instant Frappe /portfolio delivery' },
         { value: '⌘K Index', label: 'Keyboard-first command palette' },
@@ -423,32 +514,32 @@ export interface CivicReport {
 
   const EXPERIENCE = [
     {
-      period: 'Internship',
+      period: 'Sept – Nov 2025',
       role: 'Full Stack Developer Intern',
       organization: 'Infosys Springboard',
       location: 'Remote / India',
       summary:
-        'Built a civic cleanliness reporting and tracking application enabling citizens to submit street-level issues and monitor status updates in real time.',
+        'Developed a civic cleanliness reporting and tracking system enabling citizens to report street-level issues and monitor resolution progress in real time.',
       highlights: [
-        'Engineered responsive, modular React.js components for intake forms and status views.',
-        'Structured explicit four-stage issue workflows backed by clean REST API contracts.',
-        'Focused on straightforward mobile usability and clear inline form validation.',
+        'Engineered responsive, modular React.js components for intake forms and cross-device accessibility.',
+        'Structured explicit four-stage issue workflows backed by clean RESTful API contracts and backend logic.',
+        'Followed clean coding practices to maintain a scalable, documented application architecture.',
       ],
     },
     {
-      period: 'Undergraduate',
+      period: '2022 – 2026',
       role: 'B.E. in Computer Science and Engineering',
       organization: 'Sathyabama Institute of Science and Technology',
       location: 'Chennai, India',
       summary:
-        'Strong academic foundation across algorithms, relational databases, web development, machine learning, and natural language processing.',
+        'Strong academic foundation across algorithms, relational databases, web development, cybersecurity fundamentals, machine learning, and natural language processing.',
       highlights: [
-        'Completed applied builds spanning React.js web apps, Flask/Python APIs, and Streamlit ML tools.',
-        'Maintained collaborative version control workflows with Git and GitHub.',
+        'Shipped live-deployed projects spanning React.js, Flask/Python APIs, Streamlit ML apps, and cloud platforms.',
+        'Maintained collaborative version control workflows with Git, GitHub, and Postman API testing.',
       ],
     },
     {
-      period: 'Secondary',
+      period: '2020 – 2022',
       role: 'Higher Secondary Education',
       organization: 'Kalaimagal Matric Higher Secondary School',
       location: 'Chidambaram, India',
@@ -456,6 +547,14 @@ export interface CivicReport {
         'Higher secondary education centered on mathematics, computer fundamentals, and analytical problem solving.',
       highlights: [],
     },
+  ];
+
+  const CERTIFICATIONS = [
+    { issuer: 'Oracle', title: 'Cloud Infrastructure 2025 Certified Foundations Associate' },
+    { issuer: 'Cisco · AICTE', title: 'Virtual Internship Program — Cybersecurity' },
+    { issuer: 'Imarticus Learning', title: 'Machine Learning Training' },
+    { issuer: 'Creado Systemz', title: 'Full Stack Development' },
+    { issuer: 'Infosys', title: 'Springboard — Full Stack Development Internship' },
   ];
 
   const SKILL_GROUPS = [
@@ -527,6 +626,7 @@ export interface CivicReport {
     showReceipts: false,
     formValues: { name: '', email: '', organization: '', timeline: TIMELINE_OPTIONS[0], message: '' },
     formErrors: {},
+    isSending: false,
     cmdOpen: false,
     cmdQuery: '',
     cmdSelectedIdx: 0,
@@ -767,7 +867,14 @@ export interface CivicReport {
       </div>
       <h2 class="hero-plate__title">${escapeHtml(current.shortTitle)}</h2>
       <p class="hero-plate__desc">${escapeHtml(current.summary)}</p>
-      <div class="hero-plate__stack">${escapeHtml(current.stack.slice(0, 3).join(' · '))}</div>
+      <div class="hero-plate__stack" style="display:flex; align-items:center; justify-content:space-between; gap:0.75rem; flex-wrap:wrap;">
+        <span>${escapeHtml(current.stack.slice(0, 3).join(' · '))}</span>
+        ${
+          current.liveUrl
+            ? `<a href="${current.liveUrl}" target="_blank" rel="noopener noreferrer" class="live-demo-link live-demo-link--dark">Live Demo ↗</a>`
+            : ''
+        }
+      </div>
     `;
 
     tabsEl.querySelectorAll('[data-hero-idx]').forEach((btn) => {
@@ -868,6 +975,11 @@ export interface CivicReport {
                     </div>
                     <h3 class="ledger-preview__title">${escapeHtml(activePreview.shortTitle)}</h3>
                     <p class="ledger-preview__desc">${escapeHtml(activePreview.summary)}</p>
+                    ${
+                      activePreview.liveUrl
+                        ? `<div style="margin-top:0.9rem;"><a href="${activePreview.liveUrl}" target="_blank" rel="noopener noreferrer" class="live-demo-link">Live Demo ↗</a></div>`
+                        : ''
+                    }
                   </div>
                 </aside>`
               : ''
@@ -896,6 +1008,11 @@ export interface CivicReport {
                 </div>
                 <h3 class="ledger-preview__title">${escapeHtml(study.shortTitle)}</h3>
                 <p class="ledger-preview__desc">${escapeHtml(study.summary)}</p>
+                ${
+                  study.liveUrl
+                    ? `<div style="margin-top:0.9rem;"><a href="${study.liveUrl}" target="_blank" rel="noopener noreferrer" class="live-demo-link">Live Demo ↗</a></div>`
+                    : ''
+                }
               </div>
             `;
           }
@@ -910,6 +1027,10 @@ export interface CivicReport {
         .map((study, idx) => renderCasePlate(study, state.activeFilter === 'All' && idx === 0))
         .join('')}</div>`;
     }
+
+    stage.querySelectorAll('[data-stop-card]').forEach((link) => {
+      link.addEventListener('click', (e) => e.stopPropagation());
+    });
 
     stage.querySelectorAll('[data-open-study]').forEach((el) => {
       const open = () => openDrawer(el.getAttribute('data-open-study'));
@@ -948,10 +1069,17 @@ export interface CivicReport {
           </div>
           <div class="case-plate__foot">
             <span class="case-plate__stack">${escapeHtml(study.stack.slice(0, 3).join(' · '))}</span>
-            <span class="case-plate__cta">
-              <span>Read Spec</span>
-              ${arrowSvg(14)}
-            </span>
+            <div class="case-plate__actions">
+              ${
+                study.liveUrl
+                  ? `<a href="${study.liveUrl}" target="_blank" rel="noopener noreferrer" class="live-demo-link" data-stop-card>Live Demo ↗</a>`
+                  : ''
+              }
+              <span class="case-plate__cta">
+                <span>Read Spec</span>
+                ${arrowSvg(14)}
+              </span>
+            </div>
           </div>
         </div>
       </article>
@@ -1058,6 +1186,18 @@ export interface CivicReport {
         }
       </article>
     `
+    ).join('');
+  }
+
+  function renderCertifications() {
+    const el = document.getElementById('certifications-list');
+    if (!el) return;
+    el.innerHTML = CERTIFICATIONS.map(
+      (cert) => `
+      <div class="cert-item">
+        <span class="cert-item__issuer">${escapeHtml(cert.issuer)}</span>
+        <h4 class="cert-item__title">${escapeHtml(cert.title)}</h4>
+      </div>`
     ).join('');
   }
 
@@ -1203,6 +1343,15 @@ export interface CivicReport {
         <div class="drawer__stack">
           ${study.stack.map((t) => `<span class="stack-tag">${escapeHtml(t)}</span>`).join('')}
         </div>
+
+        <div class="drawer__hero-actions">
+          ${
+            study.liveUrl
+              ? `<a href="${study.liveUrl}" target="_blank" rel="noopener noreferrer" class="btn btn--signal">Open Live Demo ↗</a>`
+              : ''
+          }
+          <a href="${study.githubUrl}" target="_blank" rel="noopener noreferrer" class="btn btn--outline-bone">Source on GitHub ↗</a>
+        </div>
       </div>
 
       <div class="drawer__body">
@@ -1256,7 +1405,12 @@ export interface CivicReport {
             <h3 class="drawer-sec-title">06 · Outcome</h3>
             <p class="drawer-text">${escapeHtml(study.outcome)}</p>
             <div style="margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.65rem;">
-              <button type="button" class="btn btn--signal" id="drawer-discuss-btn">
+              ${
+                study.liveUrl
+                  ? `<a href="${study.liveUrl}" target="_blank" rel="noopener noreferrer" class="btn btn--signal">Live Demo ↗</a>`
+                  : ''
+              }
+              <button type="button" class="btn btn--obsidian" id="drawer-discuss-btn">
                 Discuss This Project
               </button>
               <a href="${study.githubUrl}" target="_blank" rel="noopener noreferrer" class="btn btn--outline-bone">
@@ -1415,20 +1569,48 @@ export interface CivicReport {
 
     if (state.latestReceipt) {
       const r = state.latestReceipt;
+      const delivered = r.deliveryStatus === 'sent';
+      const needsActivation = r.deliveryStatus === 'activation';
+      const badgeHtml = delivered
+        ? `<span class="delivery-badge">✓ Delivered to ${escapeHtml(PROFILE.email)}</span>`
+        : needsActivation
+          ? `<span class="delivery-badge delivery-badge--warn">Action needed: First-time FormSubmit activation sent to ${escapeHtml(
+              PROFILE.email
+            )}</span>`
+          : `<span class="delivery-badge delivery-badge--warn">Saved locally — use Email App fallback below</span>`;
+
+      const headingText = delivered
+        ? 'Message sent successfully'
+        : 'Message saved & ready to send';
+
+      const subtitleText = delivered
+        ? `Thanks, ${escapeHtml(r.name)}. Your message has been sent directly to ${escapeHtml(
+            PROFILE.email
+          )}. Expect a reply within 24 hours.`
+        : needsActivation
+          ? `A one-time activation email was dispatched to ${escapeHtml(
+              PROFILE.email
+            )}. After confirming it once, all future submissions arrive automatically. You can also send directly via your email app below.`
+          : `Could not reach the mail relay automatically from this browser. Click "Open in Email App" or "Copy Brief" to send directly to ${escapeHtml(
+              PROFILE.email
+            )}.`;
+
       mount.innerHTML = `
         <div class="receipt-box">
           <div class="receipt-head">
-            <span class="receipt-check" aria-hidden="true">✓</span>
+            <span class="receipt-check" aria-hidden="true">${delivered ? '✓' : '!'}</span>
             <div>
-              <div class="mono-label tabular" style="color: var(--signal);">Receipt ${escapeHtml(
-                r.id
-              )}</div>
-              <h3 style="margin: 0.3rem 0 0; font-family: var(--font-display); font-size: 1.55rem; font-weight: 600;">
-                Inquiry brief ready to send
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.6rem;">
+                <span class="mono-label tabular" style="color: var(--signal);">Receipt ${escapeHtml(
+                  r.id
+                )}</span>
+                ${badgeHtml}
+              </div>
+              <h3 style="margin: 0.45rem 0 0; font-family: var(--font-display); font-size: 1.55rem; font-weight: 600;">
+                ${headingText}
               </h3>
-              <p style="margin: 0.5rem 0 0; font-size: 0.9rem; color: var(--ink-secondary);">
-                Saved locally on this device. Send directly to ${PROFILE.email} via your email app
-                or copy the formatted brief below.
+              <p style="margin: 0.5rem 0 0; font-size: 0.9rem; color: var(--ink-secondary); line-height: 1.6;">
+                ${subtitleText}
               </p>
             </div>
           </div>
@@ -1447,15 +1629,17 @@ export interface CivicReport {
           </div>
 
           <div class="receipt-actions">
-            <a href="${formatMailtoUrl(r)}" class="btn btn--signal">Open in Email App</a>
+            <a href="${formatMailtoUrl(r)}" class="btn ${
+              delivered ? 'btn--obsidian' : 'btn--signal'
+            }">Open in Email App</a>
             <button type="button" class="btn btn--outline-bone" id="receipt-copy-btn">Copy Brief</button>
-            <button type="button" style="padding: 0.75rem 0.9rem; font-size: 0.85rem; color: var(--ink-secondary);" id="receipt-new-btn">New inquiry</button>
+            <button type="button" style="padding: 0.75rem 0.9rem; font-size: 0.85rem; color: var(--ink-secondary);" id="receipt-new-btn">Send another message</button>
           </div>
         </div>
       `;
 
       document.getElementById('receipt-copy-btn').addEventListener('click', () =>
-        copyText(formatBriefText(r), 'Inquiry brief copied')
+        copyText(formatBriefText(r), 'Message copied')
       );
       document.getElementById('receipt-new-btn').addEventListener('click', () => {
         state.latestReceipt = null;
@@ -1540,8 +1724,16 @@ export interface CivicReport {
         </div>
 
         <div class="form-foot">
-          <span class="form-hint">Generates a formatted receipt saved locally and ready to send via email.</span>
-          <button type="submit" class="btn btn--signal">Prepare Inquiry Brief</button>
+          <span class="form-hint">Sent directly to ${escapeHtml(PROFILE.email)} with a local receipt saved for you.</span>
+          <button type="submit" class="btn btn--signal ${
+            state.isSending ? 'btn--loading' : ''
+          }" ${state.isSending ? 'disabled' : ''}>
+            ${
+              state.isSending
+                ? '<span class="btn-spinner" aria-hidden="true"></span><span>Sending…</span>'
+                : '<span>Send Message</span>'
+            }
+          </button>
         </div>
       </form>
     `;
@@ -1588,8 +1780,9 @@ export interface CivicReport {
       if (countEl) countEl.textContent = `${e.target.value.length} / 1200`;
     });
 
-    document.getElementById('inquiry-form').addEventListener('submit', (e) => {
+    document.getElementById('inquiry-form').addEventListener('submit', async (e) => {
       e.preventDefault();
+      if (state.isSending) return;
       const v = state.formValues;
       const errors = {};
       if (!v.name.trim() || v.name.trim().length < 2) {
@@ -1598,8 +1791,8 @@ export interface CivicReport {
       if (!v.email.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email.trim())) {
         errors.email = 'Please enter a valid email address.';
       }
-      if (!v.message.trim() || v.message.trim().length < 16) {
-        errors.message = 'Please share a short note about the role or project (16+ characters).';
+      if (!v.message.trim() || v.message.trim().length < 8) {
+        errors.message = 'Please share a short message (at least 8 characters).';
       }
       if (Object.keys(errors).length) {
         state.formErrors = errors;
@@ -1617,7 +1810,48 @@ export interface CivicReport {
         timeline: v.timeline,
         referenceCaseStudy: state.referenceCaseStudy,
         message: v.message.trim(),
+        deliveryStatus: 'fallback',
       };
+
+      state.isSending = true;
+      renderInquiryForm();
+
+      try {
+        const res = await fetch(PROFILE.formEndpoint, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json',
+          },
+          body: JSON.stringify({
+            _subject: `${receipt.type} — ${receipt.name} (${receipt.id})`,
+            _replyto: receipt.email,
+            _template: 'table',
+            _captcha: 'false',
+            Reference: receipt.id,
+            Inquiry_Type: receipt.type,
+            Name: receipt.name,
+            Email: receipt.email,
+            Organization: receipt.organization || 'Not specified',
+            Timeline: receipt.timeline,
+            Related_Project: receipt.referenceCaseStudy || 'General',
+            Message: receipt.message,
+          }),
+        });
+        const data = await res.json().catch(() => ({}));
+        const msg = String(data.message || '').toLowerCase();
+        if (res.ok && (data.success === true || data.success === 'true')) {
+          receipt.deliveryStatus = 'sent';
+        } else if (msg.includes('activation') || msg.includes('confirm')) {
+          receipt.deliveryStatus = 'activation';
+        } else {
+          receipt.deliveryStatus = 'fallback';
+        }
+      } catch {
+        receipt.deliveryStatus = 'fallback';
+      }
+
+      state.isSending = false;
       persistInquiries([receipt, ...state.savedInquiries].slice(0, 10));
       state.latestReceipt = receipt;
       state.formErrors = {};
@@ -1625,7 +1859,11 @@ export interface CivicReport {
       state.formValues = { name: '', email: '', organization: '', timeline: TIMELINE_OPTIONS[0], message: '' };
       renderSavedReceipts();
       renderInquiryForm();
-      showToast(`Brief ${receipt.id} ready`);
+      showToast(
+        receipt.deliveryStatus === 'sent'
+          ? `Message ${receipt.id} sent to inbox`
+          : `Message ${receipt.id} saved — check email options`
+      );
     });
   }
 
@@ -1664,10 +1902,29 @@ export interface CivicReport {
       },
       {
         group: 'Actions',
-        label: 'Print Summary / Save PDF',
-        hint: 'Print',
-        run: () => window.print(),
+        label: 'Download Resume (PDF)',
+        hint: 'PDF',
+        run: () => {
+          const a = document.createElement('a');
+          a.href = PROFILE.resumeUrl;
+          a.download = 'Mohamed_Afzal_Resume.pdf';
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+        },
       },
+      {
+        group: 'Actions',
+        label: 'View Resume in New Tab',
+        hint: 'Open',
+        run: () => window.open(PROFILE.resumeUrl, '_blank', 'noopener,noreferrer'),
+      },
+      ...CASE_STUDIES.filter((s) => s.liveUrl).map((s) => ({
+        group: 'Live Demos',
+        label: `Launch ${s.shortTitle}`,
+        hint: '↗ Live',
+        run: () => window.open(s.liveUrl, '_blank', 'noopener,noreferrer'),
+      })),
     ];
     const q = state.cmdQuery.trim().toLowerCase();
     if (!q) return items;
@@ -1818,6 +2075,7 @@ export interface CivicReport {
     renderBench();
     renderExperience();
     renderSkills();
+    renderCertifications();
     renderSavedReceipts();
     renderInquiryForm();
     bindGlobalEvents();
